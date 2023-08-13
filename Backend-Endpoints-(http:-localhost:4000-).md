@@ -16,5 +16,5 @@
 | Delete| /friends/:username| Logged-in user deletes a friendship or friendRequest of :username |
 | Get   | /block            | Shows a list of users, that are blocked by the logged-in user |
 | Get   | /block/by         | Shows a list of users, that the logged-in user is blocked by|
-| Post  | /block/:username  | Logged-in user blocks user :username |
+| Post  | /block/:username  | Logged-in user blocks the user :username |
 | Delete| /block/:username  | Logged-in user unblock the user :username |
