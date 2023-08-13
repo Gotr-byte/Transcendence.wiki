@@ -4,6 +4,9 @@
 | Get   | /auth/42/callback | Handles the redirect after successful 42 authentication |
 | Get   | /auth/status      | Shows authentication status |
 | Get   | /auth/logout      | Logout the user |
+| Get   | /2fa/activate     | Activates 2FA for the logged-in user and returns the QR Code to register to a authentication app|
+| Post  | /2fa/verify       | Verifies if the posted verification token is valid |
+| Post  | /2fa/deactivate   | Deactivates 2FA for the logged-in user|
 | Get   | /profile          | Shows Profile of logged in User |
 | Patch | /profile          | Changes Profile of current user, allowed changes: username, is2Fa & avatar |
 | Get   | /users/all        | Shows all users |
