@@ -8,7 +8,7 @@
 | Post  | /2fa/verify       | Verifies if the posted verification token is valid |
 | Post  | /2fa/deactivate   | Deactivates 2FA for the logged-in user|
 | Get   | /profile          | Shows Profile of logged in User |
-| Patch | /profile          | Changes Profile of current user, allowed changes: username, is2Fa & avatar |
+| Patch | /profile          | Changes Profile of current user, allowed changes: username & avatar |
 | Get   | /users/all        | Shows all users |
 | Get   | /users/:username  | Shows a specific user |
 | Get   | /friends          | Shows all friends of the logged-in user |
