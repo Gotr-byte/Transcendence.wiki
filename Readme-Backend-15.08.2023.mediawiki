@@ -1,0 +1,72 @@
+= Backend Setup Instructions =
+
+Follow these steps to set up and run the backend on your local machine.
+
+== Step 1: Checkout the Authentication Branch ==
+
+Make sure you're on the 'authentication' branch of the repository.
+
+<pre>
+git checkout authentication
+</pre>
+
+== Step 2: Configure Environment Variables ==
+
+1. Rename the `test.env` file in the root directory to `.env`
+
+2. Then open the `.env` file and add your secret and UID:  
+
+<pre>
+SECRET_KEY=your_42_secret
+UID=your_42_uid
+</pre>
+
+== Step 3: Run Containers ==
+
+Use the following command to start the development containers:
+
+<pre>
+make dev
+</pre>
+
+To restart the containers clean, you can use:
+
+<pre>
+make dev_re
+</pre>
+
+'''Note:''' Database changes will not be saved after running `make clean` or `make dev_re`.
+
+== Step 4: Authentication ==
+
+1. Once the containers are running, open your web browser and go to [http://localhost:4000/auth/login http://localhost:4000/auth/login].
+
+2. Use your credentials to authenticate.
+
+
+== Step 5: Access Endpoints ==
+
+After logging in, you can access the API endpoints. For example:
+
+- Profile: [http://localhost:4000/profile http://localhost:4000/profile]
+
+== Additional Note for POST Requests ==
+
+Making POST requests using API testing tools like Postman can be a bit tricky due to authentication. Here's a workaround:
+
+1. Install the [https://chrome.google.com/webstore/detail/tabbed-postman-rest-clien/coohjcphdfgbiolnekdpbcijmhambjff Tabbed Postman] browser extension for Brave/Chrome.
+
+2. Authenticate by using the browser by visiting the login endpoint.
+
+3. To send POST requests, switch to Tabbed Postman and use it to send the requests.
+
+
+== Prisma Studio ==
+
+For visualizing changes in the database, you can use Prisma Studio:
+
+1. Open your web browser and navigate to [http://localhost:5555 http://localhost:5555].
+
+2. Use Prisma Studio to interactively explore and manage the database.
+
+These instructions are based on the state of the project as of August 15, 2023.
