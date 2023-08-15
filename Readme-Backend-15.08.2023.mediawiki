@@ -35,7 +35,7 @@ To restart the containers clean, you can use:
 make dev_re
 </pre>
 
-'''Note:''' Database changes will not be saved after running `make clean` or `make dev_re`.
+'''Note:''' Database changes will not be saved after running `make clean` or `make dev_re` you can also run make fclean to clean your whole local docker environment.
 
 == Step 4: Authentication ==
 
