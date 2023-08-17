@@ -50,7 +50,7 @@ After logging in, you can access the API endpoints. For example:
 
 - Profile: [http://localhost:4000/profile http://localhost:4000/profile]
 
-== Additional Note for POST Requests ==
+== Additional Note for POST/PATCH/DELETE Requests ==
 
 Making POST requests using API testing tools like Postman can be a bit tricky due to authentication. Here's a workaround:
 
@@ -58,7 +58,7 @@ Making POST requests using API testing tools like Postman can be a bit tricky du
 
 2. Authenticate by using the browser by visiting the login endpoint.
 
-3. To send POST requests, switch to Tabbed Postman and use it to send the requests.
+3. To send POST/PATCH/DELETE requests, switch to Tabbed Postman and use it to send the requests.
 
 
 == Prisma Studio ==
