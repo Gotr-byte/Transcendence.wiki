@@ -1,0 +1,1 @@
+https://dev.to/toluagboola/build-the-game-of-life-with-react-and-typescript-5e0d
