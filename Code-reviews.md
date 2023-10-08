@@ -1,0 +1,1 @@
+https://google.github.io/eng-practices/review/reviewer/standard.html
