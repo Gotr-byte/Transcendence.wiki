@@ -22,12 +22,13 @@ Find a certain member by name, to ask for a match:
 and get the following answers:
 
 user was empty in request
-![image](https://github.com/Gotr-byte/Transcendence/assets/77735052/dc07463e-6529-4f09-8b92-7a37f46f28ea)
+![image](https://github.com/Gotr-byte/Transcendence/assets/77735052/abe95e1d-ad85-4587-8883-a36868d837e3)
 
 user does not exist in Database
 ![image](https://github.com/Gotr-byte/Transcendence/assets/77735052/ee3e97e0-4861-4f87-8b5f-e1842e000e0e)
 
 user known, but online or in an other game already
+![image](https://github.com/Gotr-byte/Transcendence/assets/77735052/d570fd75-757b-4170-aebd-4224b103cbb6)
 
 
 
