@@ -1,6 +1,6 @@
 To Find a random match partner, the user can join the matchmaking like this:
 
-![image](https://github.com/Gotr-byte/Transcendence/assets/77735052/a6bb10c7-95c9-4672-9c4a-409573f38b8c)
+![image](https://github.com/Gotr-byte/Transcendence/assets/77735052/f6ba5388-b7f0-4fed-a637-f32929f8ec9f)
 
 
 If another user does the same, they are a match.
