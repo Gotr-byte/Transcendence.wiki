@@ -33,7 +33,8 @@ user known, but offline or in an other game already
 ![image](https://github.com/Gotr-byte/Transcendence/assets/77735052/d570fd75-757b-4170-aebd-4224b103cbb6)
 
 user is known, online and available
-![image](https://github.com/Gotr-byte/Transcendence/assets/77735052/7f751bfb-748e-4584-a472-fd8abc64216f)
+![image](https://github.com/Gotr-byte/Transcendence/assets/77735052/87271bc5-7a48-4ed8-80fd-607ffe21ccf0)
+
 
 
 
