@@ -35,6 +35,10 @@ user known, but offline or in an other game already
 user is known, online and available
 ![image](https://github.com/Gotr-byte/Transcendence/assets/77735052/87271bc5-7a48-4ed8-80fd-607ffe21ccf0)
 
+Now the user will get a request event on his socket Channel "GameRequest". It will have a json payload
+in which the requester id, name, receiver id, name and a timestamp is sent
+![image](https://github.com/Gotr-byte/Transcendence/assets/77735052/5fde7ae9-4fc0-41be-8ce2-e87cdcbae1bf)
+
 
 
 
