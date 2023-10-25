@@ -6,7 +6,7 @@ I like to list achievements that a user can obtain on our project with identifie
 
 - Created a channel -> CHANNELMAKER
 
-- Ended a friendship -> FRIEND
+- Ended a friendship -> NOFRIENDER
 
 - Blocked a user -> BLOCKPRENTICE
 
