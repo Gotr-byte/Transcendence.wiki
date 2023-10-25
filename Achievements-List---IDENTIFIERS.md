@@ -27,3 +27,5 @@ I like to list achievements that a user can obtain on our project with identifie
 - changed avatar for the first time -> AVATARISH
 
 - changed username -> DRALIAS
+
+- Enable 2fa -> PARANOID
