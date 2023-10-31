@@ -30,4 +30,4 @@ I like to list achievements that a user can obtain on our project with identifie
 
 - Enable 2fa -> PARANOID
 
-- Promoted to Admin -> ADMINISTER
+- Promoted to Admin -> ADMINISTART
