@@ -20,9 +20,9 @@ I like to list achievements that a user can obtain on our project with identifie
 
 - Gained X Points -> TOPSCORER
 
-- Won 5 games in a row -> ONFIRE
+- Won 3 games in a row -> ONFIRE
 
-- Lost 5 games in a row -> BADLUCK
+- Lost 3 games in a row -> BADLUCK
 
 - changed avatar for the first time -> AVATARISH
 
