@@ -29,3 +29,5 @@ I like to list achievements that a user can obtain on our project with identifie
 - changed username -> DRALIAS
 
 - Enable 2fa -> PARANOID
+
+- Promoted to Admin -> ADMINISTER
