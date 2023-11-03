@@ -1,6 +1,7 @@
-GameLoop Responses:
-1. "GameOver" - the game is over FE should shutdown the match canvas
-2. "OpponentDisconnected" - the game is over as well in the FE the user should see an alert that the other user has left the game and that the remaining user has won the match 3-0 and the match canvas should be closed
+EndGame Responses:
+1. "You won!" - the game is over FE should shutdown the match canvas
+3. "You lost!" - the game is over FE should shutdown the match canvas
+2. "Opponent Disconnected, you won by 3-0" - the game is over as well in the FE the user should see an alert that the other user has left the game and that the remaining user has won the match 3-0 and the match canvas should be closed
 
 
 To Find a random match partner, the user can join the matchmaking like this:
