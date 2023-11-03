@@ -1,3 +1,8 @@
+Game Responses:
+"GameOver" - the game is over FE should shutdown the match canvas
+"OpponentDisconnected" - the game is over as well in the FE the user should see an alert that the other user has left the game and that the remaining user has won the match 3-0 and the match canvas should be closed
+
+
 To Find a random match partner, the user can join the matchmaking like this:
 
 ![image](https://github.com/Gotr-byte/Transcendence/assets/77735052/f7181d65-a9f0-4f09-83d8-7b7abb691810)
