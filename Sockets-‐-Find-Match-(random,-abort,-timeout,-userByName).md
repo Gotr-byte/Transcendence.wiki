@@ -24,8 +24,9 @@ check if the random matching timed out (empty answer, if not yet):
 
 
 
-Find a certain member by name, to ask for a match:
-![image](https://github.com/Gotr-byte/Transcendence/assets/77735052/112adf81-5b56-4e12-a433-91336b5070f7)
+Find a certain member by name, to ask for a match: (JSON Object with {"name": name, "game": gameType}
+![image](https://github.com/Gotr-byte/Transcendence/assets/77735052/4d374e8e-2719-49a6-962b-889eba498793)
+
 
 and get the following answers:
 
